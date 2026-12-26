@@ -26,7 +26,7 @@ itertools = "<0.17.0"
 egui = { version = "=0.38.1", features = ["color-hex"] }
 eframe = "=0.38.1"
 duplicate = "=2.0.1"
-no-panic = "=0.1.37"
+no-panic = "=0.1.38"
 
 [lints.rust]
 future_incompatible = "deny"
