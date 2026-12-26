@@ -1929,9 +1929,9 @@ dependencies = [
 
 [[package]]
 name = "no-panic"
-version = "0.1.37"
+version = "0.1.38"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fc80370b4544f28ffa317e3c3474ee3ecbfe269196c01ae657d9f837a7d944a1"
+checksum = "3c47cd32132b920a84d97376dec83eb181c4f7893c7fbb426a6fd3fa0589e93d"
 dependencies = [
  "proc-macro2",
  "quote",
